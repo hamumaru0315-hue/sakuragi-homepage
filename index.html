@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>サクラギ系列 キャスト求人｜ガールズバー・コンカフェ</title>
+<meta name="description" content="サクラギ系列のガールズバー・コンカフェで一緒に働くキャストを募集中。まずはスマホから気軽にご相談ください。">
+<style>
+  :root{
+    --bg:#171017; --panel:#241722; --panel2:#2e1c2b;
+    --pink:#ff7eb6; --pink2:#ffb3d1; --gold:#e8c98a;
+    --text:#fff7fa; --muted:#d8c3cf; --line:rgba(255,179,209,.22);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:#0f0a0e; color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;
+    line-height:1.7; -webkit-text-size-adjust:100%;
+  }
+  .page{max-width:480px;margin:0 auto;background:var(--bg);min-height:100vh;box-shadow:0 0 40px rgba(0,0,0,.5)}
+  header{
+    position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;
+    padding:12px 18px;background:rgba(23,16,23,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)
+  }
+  .logo{font-weight:800;letter-spacing:.08em}
+  .logo span{color:var(--pink)}
+  .header-cta{background:var(--pink);color:#2b0f1e;font-weight:800;text-decoration:none;padding:8px 14px;border-radius:999px;font-size:14px}
+  .hero{
+    padding:64px 22px 44px;text-align:center;
+    background:
+      radial-gradient(circle at 20% 10%,rgba(255,126,182,.35),transparent 42%),
+      radial-gradient(circle at 85% 25%,rgba(232,201,138,.22),transparent 38%),
+      linear-gradient(160deg,#3a1830,#171017 70%);
+  }
+  .badge{display:inline-block;border:1px solid var(--pink);color:var(--pink2);border-radius:999px;padding:4px 14px;font-size:13px;font-weight:700;letter-spacing:.12em}
+  h1{font-size:38px;line-height:1.25;margin:20px 0 6px}
+  h1 .accent{color:var(--pink)}
+  .hero-sub{font-size:18px;font-weight:700;margin:0 0 14px}
+  .hero p.lead{color:var(--muted);margin:0 auto 26px;max-width:360px}
+  .cta{
+    display:block;background:linear-gradient(135deg,var(--pink),#ff5c9e);color:#fff;text-decoration:none;
+    font-size:18px;font-weight:800;padding:16px;border-radius:16px;box-shadow:0 10px 24px rgba(255,92,158,.35)
+  }
+  .cta-sub{font-size:13px;color:var(--muted);margin-top:10px}
+  .points{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:28px}
+  .point{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:14px;padding:12px 6px;font-size:13px;font-weight:700}
+  .point b{display:block;color:var(--gold);font-size:16px}
+  section{padding:42px 22px}
+  section.alt{background:var(--panel)}
+  h2{font-size:25px;text-align:center;margin:0 0 8px}
+  h2::after{content:"";display:block;width:44px;height:3px;background:var(--pink);border-radius:2px;margin:12px auto 0}
+  .section-lead{text-align:center;color:var(--muted);margin:14px 0 24px}
+  .cards{display:grid;gap:14px}
+  .card{background:var(--panel2);border:1px solid var(--line);border-radius:18px;padding:20px}
+  section.alt .card{background:var(--bg)}
+  .card h3{margin:0 0 6px;font-size:18px;color:var(--pink2)}
+  .card p{margin:0;color:var(--muted)}
+  .todo{color:var(--gold);font-weight:700}
+  table{width:100%;border-collapse:collapse;background:var(--panel2);border-radius:16px;overflow:hidden}
+  th,td{padding:14px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);font-size:15px}
+  th{width:34%;color:var(--pink2);background:rgba(255,126,182,.08)}
+  tr:last-child th,tr:last-child td{border-bottom:none}
+  .steps{counter-reset:step;display:grid;gap:14px}
+  .step{display:flex;gap:14px;background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:18px}
+  .step::before{
+    counter-increment:step;content:counter(step);flex:0 0 34px;height:34px;border-radius:50%;
+    background:var(--pink);color:#2b0f1e;font-weight:800;display:flex;align-items:center;justify-content:center
+  }
+  .step h3{margin:2px 0 4px;font-size:16px}
+  .step p{margin:0;color:var(--muted);font-size:14px}
+  details{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+  summary{font-weight:700;cursor:pointer}
+  details p{color:var(--muted);margin:10px 0 0}
+  .final{text-align:center;background:linear-gradient(160deg,#3a1830,#171017)}
+  footer{padding:28px 22px 110px;text-align:center;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+  .sticky-cta{
+    position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:min(480px,100%);z-index:20;
+    padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+    background:rgba(23,16,23,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line)
+  }
+  .sticky-cta a{display:block;text-align:center;background:linear-gradient(135deg,#06c755,#04a847);color:#fff;
+    text-decoration:none;font-weight:800;font-size:17px;padding:15px;border-radius:14px}
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="logo">サクラギ<span>系列</span></div>
+    <a class="header-cta" href="#apply">応募・相談</a>
+  </header>
+
+  <div class="hero">
+    <span class="badge">CAST RECRUIT</span>
+    <h1>かわいく、<br><span class="accent">自分らしく</span>働こう。</h1>
+    <p class="hero-sub">ガールズバー＆コンカフェ<br>キャスト募集中</p>
+    <p class="lead">「ちょっと気になる」くらいの気持ちで大丈夫。まずはスマホから、質問だけでも送ってください。</p>
+    <a class="cta" href="#apply">LINEで気軽に相談する</a>
+    <div class="cta-sub">応募を決めていなくてもOK・相談だけでも歓迎です</div>
+    <div class="points">
+      <div class="point"><b>2業態</b>ガールズバー<br>コンカフェ</div>
+      <div class="point"><b>スマホ</b>相談・応募<br>かんたん</div>
+      <div class="point"><b>時給</b><span class="todo">【要入力】</span><br>円〜</div>
+    </div>
+  </div>
+
+  <section>
+    <h2>選べる2つの働き方</h2>
+    <p class="section-lead">雰囲気の違う2業態から、自分に合うお店を選べます。</p>
+    <div class="cards">
+      <div class="card">
+        <h3>ガールズバー</h3>
+        <p>カウンター越しにお客様と楽しくお話しするお仕事です。<span class="todo">【店舗名・エリアを入力】</span></p>
+      </div>
+      <div class="card">
+        <h3>コンセプトカフェ</h3>
+        <p>かわいい衣装で、コンセプトの世界観を一緒に作るお仕事です。<span class="todo">【店舗名・エリアを入力】</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <h2>はじめてでも安心</h2>
+    <p class="section-lead">応募前に気になることを、先に全部聞いてください。</p>
+    <div class="cards">
+      <div class="card">
+        <h3>相談だけでもOK</h3>
+        <p>いきなり応募しなくて大丈夫です。お給料やシフトのことだけ聞くのも歓迎です。</p>
+      </div>
+      <div class="card">
+        <h3>お店の雰囲気を確認</h3>
+        <p><span class="todo">【見学・体験入店ができるか入力】</span></p>
+      </div>
+      <div class="card">
+        <h3>無理のないシフト相談</h3>
+        <p><span class="todo">【週何日からOKか・勤務時間を入力】</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>募集要項</h2>
+    <p class="section-lead">詳しい条件は、相談のときに分かりやすくお伝えします。</p>
+    <table>
+      <tr><th>業態</th><td>ガールズバー／コンセプトカフェ</td></tr>
+      <tr><th>仕事内容</th><td>接客、ドリンク作り、店内業務など</td></tr>
+      <tr><th>勤務地</th><td class="todo">【店舗名・住所・最寄り駅を入力】</td></tr>
+      <tr><th>給与</th><td class="todo">【時給・各種バックを入力】</td></tr>
+      <tr><th>勤務時間</th><td class="todo">【営業時間・シフト例を入力】</td></tr>
+      <tr><th>応募資格</th><td class="todo">【年齢条件を入力（例：18歳以上）】</td></tr>
+      <tr><th>待遇</th><td class="todo">【日払い・送り・衣装貸出・ノルマ有無などを入力】</td></tr>
+    </table>
+  </section>
+
+  <section class="alt">
+    <h2>応募の流れ</h2>
+    <p class="section-lead">スマホだけで、かんたん4ステップです。</p>
+    <div class="steps">
+      <div class="step"><div><h3>LINEで相談</h3><p>気になることを送るだけ。「求人を見ました」の一言でもOKです。</p></div></div>
+      <div class="step"><div><h3>面接・お店見学</h3><p>条件や雰囲気を実際に確認できます。</p></div></div>
+      <div class="step"><div><h3>体験入店</h3><p><span class="todo">【体験入店の有無・給与を入力】</span></p></div></div>
+      <div class="step"><div><h3>勤務スタート</h3><p>分からないことは、先輩スタッフに聞きながら覚えていけます。</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>よくある質問</h2>
+    <p class="section-lead">ここにない質問も、LINEで気軽にどうぞ。</p>
+    <details>
+      <summary>未経験でも応募できますか？</summary>
+      <p><span class="todo">【回答を入力】</span></p>
+    </details>
+    <details>
+      <summary>週に何日から働けますか？</summary>
+      <p><span class="todo">【回答を入力】</span></p>
+    </details>
+    <details>
+      <summary>衣装やメイクはどうすればいいですか？</summary>
+      <p><span class="todo">【回答を入力】</span></p>
+    </details>
+    <details>
+      <summary>お酒が飲めなくても大丈夫ですか？</summary>
+      <p><span class="todo">【回答を入力】</span></p>
+    </details>
+    <details>
+      <summary>相談だけでもいいですか？</summary>
+      <p>もちろんです。応募を決める前に、気になることを全部聞いてください。</p>
+    </details>
+  </section>
+
+  <section class="final" id="apply">
+    <h2>まずは相談から</h2>
+    <p class="section-lead">「気になるな」と思ったら、その気持ちのうちに。<br>質問だけでも大歓迎です。</p>
+    <!-- 応募先LINEのURLが決まったら、下の href="#" をLINEのURLに差し替えてください -->
+    <a class="cta" href="#">LINEで相談・応募する</a>
+    <div class="cta-sub"><span class="todo">【応募先LINE／InstagramのURLを入力】</span></div>
+  </section>
+
+  <footer>
+    サクラギ系列<br>
+    ガールズバー・コンセプトカフェ キャスト求人
+  </footer>
+</div>
+
+<div class="sticky-cta">
+  <a href="#apply">LINEで気軽に相談する</a>
+</div>
+</body>
+</html>
